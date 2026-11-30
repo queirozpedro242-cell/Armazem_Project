@@ -7,7 +7,8 @@ Rodrigo Ryoji Oliveira Monma
 
 ----------------------------------------------------------------------
 Projeto em java que simula um gerenciamento de armazém dentro do terminal
-----------------------------------------------------------------------
+
+
 # Funcionalidades comuns:
 - Login e Cadastro do usuário que pode ser um gerente ou um cliente.
 
@@ -21,3 +22,9 @@ Projeto em java que simula um gerenciamento de armazém dentro do terminal
 # Funcionalidades para um cliente:
 - Ver os armazéns disponiveis;
 - Fazer o pedido, com calculo de precificação do carrinho e tempo de espera;
+
+----------------------------------------------------------------------
+
+# Instruções:
+- Para escolher as ações basta digitar no terminal o numero da ação ilustrada no "menu";
+- Informar datas usando dd/mm/aaaa;
