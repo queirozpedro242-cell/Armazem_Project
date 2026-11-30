@@ -1,2 +1,9 @@
 # Armazem_Project
-Projeto em java que simula um gerenciamento de armázem
+----------------------------------------------------------------------
+Pedro Augusto Leão Queiroz
+Rodrigo Ryoji Oliveira Monma
+----------------------------------------------------------------------
+Projeto em java que simula um gerenciamento de armazém dentro do terminal
+----------------------------------------------------------------------
+# Funcionalidades:
+- 
